@@ -1,0 +1,131 @@
+.student{
+    background-color: rgb(175, 127, 219);
+
+}
+
+#student_data{
+    width: 80%;
+}
+
+#student_data th td{
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+
+tr:hover{
+    background-color: rgb(173, 209, 214);
+}
+
+#student_data th{
+    background-color: rgb(6, 50, 56);
+    color: #ffffff;
+}
+
+#student_data tr:nth-child(even){
+    background-color: rgb(189, 207, 209);
+}
+
+#menu_table{
+    table-layout: fixed;
+}
+
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 2px solid #444;
+}
+
+tr:hover {
+    background-color: rgb(173, 209, 214);
+}
+
+
+#menu_table {
+    
+}
+
+#menu_table caption {
+    caption-side: top;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#menu_table th {
+    background-color: rgb(6, 50, 56);
+    color: white;
+}
+
+#menu_table .price {
+    color: darkgreen;
+    font-weight: bold;
+    text-align: center;
+}
+
+#menu_table {
+    border: solid black 1px;
+    border-radius: 12px;
+}
+
+#employee_table {
+    background-color: rgb(240, 245, 248);
+}
+
+#employee_table th {
+    background: linear-gradient(to right, rgb(6, 50, 56), rgb(20, 90, 100));
+    color: white;
+}
+
+#employee_table tr:nth-child(even) {
+    background-color: rgb(189, 207, 209);
+}
+
+
+#order_table {
+    margin: auto;
+}
+
+#order_table th {
+    background-color: rgb(6, 50, 56);
+    color: white;
+}
+
+.delivered {
+    color: green;
+    font-weight: bold;
+}
+
+.pending {
+    color: orange;
+    font-weight: bold;
+}
+
+.cancelled {
+    color: red;
+    font-weight: bold;
+}
+
+#timetable_table th {
+    background-color: rgb(6, 50, 56);
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#timetable_table td, 
+#timetable_table th {
+    border: 1.5px solid rgb(120, 150, 160);
+}
+
+.math {
+    background-color: rgb(175, 127, 219);
+}
+
+.cs {
+    background-color: rgb(127, 219, 175);
+}
+
+.eng {
+    background-color: rgb(219, 175, 127);
+}
